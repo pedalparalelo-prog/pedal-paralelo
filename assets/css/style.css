@@ -489,3 +489,421 @@ h3 {
     max-width: 280px;
   }
 }
+
+/* Apresentação do grupo */
+.sobre-valores {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-block: 2.5rem;
+}
+
+.valor {
+  padding: 1.5rem;
+  border-top: 3px solid var(--verde);
+  background: var(--suave);
+  border-radius: 0 0 8px 8px;
+}
+
+.valor:nth-child(2) {
+  border-color: var(--laranja);
+}
+
+.valor h3 {
+  margin: 0 0 1rem;
+  color: var(--verde);
+}
+
+.valor:nth-child(2) h3 {
+  color: var(--laranja);
+}
+
+.valor p {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .sobre-valores {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Agenda de passeios */
+.agenda-card {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  margin-top: 2rem;
+  overflow: hidden;
+  border: 1px solid #3a3a3a;
+  border-radius: 12px;
+  background: var(--papel);
+}
+
+.agenda-chamada {
+  padding: 2rem;
+  border-left: 5px solid var(--laranja);
+  background:
+    linear-gradient(145deg, rgb(182 255 0 / 8%), transparent),
+    var(--preto);
+}
+
+.agenda-chamada h3 {
+  margin-block: 1.5rem;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.agenda-informacoes {
+  min-width: 0;
+  padding: 2rem;
+}
+
+.agenda-informacoes h4 {
+  margin: 0 0 1.5rem;
+  font-size: 1.15rem;
+}
+
+.agenda-detalhes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+}
+
+.agenda-detalhes div {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #383838;
+}
+
+.agenda-detalhes dt {
+  margin-bottom: 0.25rem;
+  color: var(--verde);
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.agenda-detalhes dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.agenda-nota {
+  margin: 1.5rem 0 0;
+  color: #c9c9c9;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .agenda-card {
+    grid-template-columns: 1fr;
+  }
+
+  .agenda-chamada,
+  .agenda-informacoes {
+    padding: 1.5rem;
+  }
+
+  .agenda-detalhes {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Viagens do grupo */
+.viagem-card {
+  margin-top: 2rem;
+  overflow: hidden;
+  border: 1px solid #3a3a3a;
+  border-radius: 12px;
+  background: var(--suave);
+}
+
+.viagem-destaque {
+  padding: 2.5rem;
+  border-bottom: 3px solid var(--laranja);
+  background:
+    radial-gradient(
+      ellipse at top right,
+      rgb(255 133 0 / 15%),
+      transparent 65%
+    ),
+    var(--preto);
+}
+
+.viagem-destaque h3 {
+  max-width: 650px;
+  margin-block: 1.5rem 1rem;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.viagem-destaque p {
+  margin-bottom: 0;
+}
+
+.viagem-conteudo {
+  padding: 2.5rem;
+}
+
+.viagem-conteudo h4 {
+  margin: 0 0 1.5rem;
+  font-size: 1.15rem;
+}
+
+@media (max-width: 700px) {
+  .viagem-destaque,
+  .viagem-conteudo {
+    padding: 1.5rem;
+  }
+}
+
+/* Galeria e álbuns */
+.albuns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.album {
+  overflow: hidden;
+  border: 1px solid #383838;
+  border-radius: 10px;
+  background: var(--suave);
+}
+
+.album-capa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 1.5rem;
+  border-bottom: 3px solid var(--verde);
+  background:
+    repeating-linear-gradient(
+      135deg,
+      transparent 0 30px,
+      rgb(182 255 0 / 5%) 30px 32px
+    ),
+    #182016;
+}
+
+.album-capa-viagens {
+  border-color: var(--laranja);
+  background:
+    repeating-linear-gradient(
+      135deg,
+      transparent 0 30px,
+      rgb(255 133 0 / 5%) 30px 32px
+    ),
+    #261c13;
+}
+
+.album-capa-galera {
+  background:
+    radial-gradient(circle at center, #30391d, #171717);
+}
+
+.album-capa span {
+  color: #dedede;
+  font-size: 0.9rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+
+.album-conteudo {
+  padding: 1.5rem;
+}
+
+.album-categoria {
+  margin: 0 0 0.75rem;
+  color: var(--verde);
+  font-size: 0.9rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+.album-conteudo h3 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+.album-status {
+  display: block;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #414141;
+  color: #c9c9c9;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .albuns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .albuns {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Apresentação dos administradores */
+.equipe-pendente {
+  margin-top: 2rem;
+  padding: 2rem;
+  border: 1px dashed var(--verde);
+  border-radius: 10px;
+  background: var(--suave);
+}
+
+.equipe-pendente h3 {
+  margin-block: 1.5rem 1rem;
+  font-size: 1.6rem;
+}
+
+.equipe-pendente p {
+  margin-bottom: 0;
+}
+
+.equipe-apoio {
+  margin-top: 2rem;
+  padding-left: 1.5rem;
+  border-left: 4px solid var(--laranja);
+}
+
+.equipe-apoio h3 {
+  margin-top: 0;
+}
+
+.equipe-apoio .botao {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .equipe-pendente {
+    padding: 1.5rem;
+  }
+}
+
+/* Parceiros e apoiadores */
+.parceiros-espaco {
+  margin-top: 2rem;
+  padding: 2rem;
+  border: 1px dashed var(--verde);
+  border-radius: 10px;
+  background: var(--preto);
+}
+
+.parceiros-espaco h3 {
+  margin-block: 1.5rem 1rem;
+  font-size: 1.6rem;
+}
+
+.parceiros-espaco p {
+  margin-bottom: 0;
+}
+
+.parceria-convite {
+  margin-top: 2rem;
+  padding: 2rem;
+  border-left: 4px solid var(--laranja);
+  background: var(--papel);
+  border-radius: 0 10px 10px 0;
+}
+
+.parceria-convite h3 {
+  margin-top: 0;
+}
+
+.parceria-convite .botao {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .parceiros-espaco,
+  .parceria-convite {
+    padding: 1.5rem;
+  }
+}
+
+/* Contato */
+.contato-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding: 2rem;
+  border: 1px solid #383838;
+  border-left: 4px solid var(--verde);
+  border-radius: 10px;
+  background: var(--suave);
+}
+
+.contato-card > div {
+  min-width: 0;
+}
+
+.contato-card h3 {
+  margin-top: 0;
+}
+
+.contato-email {
+  color: var(--verde);
+  font-weight: bold;
+  overflow-wrap: anywhere;
+  text-underline-offset: 4px;
+}
+
+/* Rodapé */
+.rodape-principal {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 2rem;
+}
+
+.rodape-marca img {
+  display: block;
+  width: 100px;
+  height: auto;
+}
+
+.rodape-principal p {
+  margin: 0.3rem 0;
+}
+
+.rodape-links {
+  width: auto;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0;
+}
+
+.rodape-creditos {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #383838;
+  color: #c9c9c9;
+}
+
+.rodape-creditos a {
+  color: var(--verde);
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .contato-card {
+    padding: 1.5rem;
+  }
+
+  .rodape-principal {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
