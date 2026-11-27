@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+
+  <title>Gerenciar Galeria | Pedal Paralelo</title>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+  <link rel="stylesheet" href="assets/css/galeria-editor.css">
+
+  <script type="module" src="assets/js/galeria-editor.js"></script>
+</head>
+
+<body class="pagina-admin">
+  <main class="acesso-card">
+    <p class="etiqueta">PAINEL EDITORIAL</p>
+    <h1>Álbuns e fotografias</h1>
+
+    <p id="status-galeria" role="status" aria-live="polite">
+      Verificando acesso…
+    </p>
+
+    <section id="area-galeria" hidden>
+      <h2>Criar álbum</h2>
+      <p>Organize cada pedal ou viagem em um álbum próprio.</p>
+
+      <form id="form-album" class="galeria-form">
+        <label for="album-titulo">Nome do álbum *</label>
+        <input
+          id="album-titulo"
+          name="titulo"
+          type="text"
+          minlength="3"
+          maxlength="120"
+          required
+        >
+
+        <label for="album-tipo">Tipo de evento *</label>
+        <select id="album-tipo" name="tipo" required>
+          <option value="pedal">Pedal</option>
+          <option value="viagem">Ciclo viagem</option>
+        </select>
+
+        <label for="album-data">Data do evento</label>
+        <input id="album-data" name="data_evento" type="date">
+
+        <label for="album-descricao">Descrição</label>
+        <textarea
+          id="album-descricao"
+          name="descricao"
+          rows="4"
+          maxlength="10000"
+        ></textarea>
+
+        <button class="botao" type="submit">
+          Criar rascunho
+        </button>
+      </form>
+
+      <div class="editores-cabecalho">
+        <h2>Álbuns cadastrados</h2>
+
+        <button id="atualizar-albuns" class="botao-secundario" type="button">
+          Atualizar álbuns
+        </button>
+      </div>
+
+      <ul id="lista-albuns" class="lista-editores"></ul>
+
+      <section id="album-aberto" hidden>
+        <h2 id="titulo-album-aberto"></h2>
+
+        <p class="acesso-nota">
+          Álbum em rascunho. As fotos não serão publicadas nesta etapa.
+        </p>
+
+        <form id="form-upload" class="galeria-form">
+          <label for="arquivos-fotos">Selecione as fotografias</label>
+
+          <input
+            id="arquivos-fotos"
+            type="file"
+            accept="image/jpeg,image/png,image/webp"
+            multiple
+            required
+          >
+
+          <p class="acesso-nota">
+            JPG, PNG ou WebP. Até 10 MB por foto.
+            As imagens serão enviadas no formato e tamanho originais.
+          </p>
+
+          <button class="botao" type="submit">
+            Enviar fotos
+          </button>
+        </form>
+
+        <button id="atualizar-fotos" class="botao-secundario" type="button">
+          Atualizar fotos
+        </button>
+
+        <div id="lista-fotos" class="galeria-miniaturas"></div>
+      </section>
+
+      <p id="mensagem-galeria" role="status" aria-live="polite"></p>
+    </section>
+
+    <p><a href="admin.html">Voltar ao painel de acesso</a></p>
+
+    <noscript>Ative o JavaScript para utilizar o painel.</noscript>
+  </main>
+</body>
+</html>

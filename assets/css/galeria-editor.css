@@ -1,0 +1,124 @@
+/* Formulários da galeria */
+.galeria-form {
+  display: grid;
+  gap: 0.75rem;
+  margin-block: 1.5rem 2.5rem;
+}
+
+.galeria-form label {
+  font-weight: bold;
+}
+
+.galeria-form input,
+.galeria-form select,
+.galeria-form textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 0.85rem;
+  border: 1px solid #777;
+  border-radius: 6px;
+  background: var(--preto);
+  color: white;
+  color-scheme: dark;
+  font: inherit;
+}
+
+.galeria-form textarea {
+  resize: vertical;
+}
+
+.galeria-form select {
+  appearance: none;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.85rem center;
+}
+
+.galeria-form input:focus-visible,
+.galeria-form select:focus-visible,
+.galeria-form textarea:focus-visible {
+  outline: 3px solid var(--verde);
+  outline-offset: 3px;
+}
+
+.galeria-form button {
+  justify-self: start;
+}
+
+#album-aberto {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #414141;
+}
+
+/* Miniaturas preservam a imagem inteira */
+.galeria-miniaturas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+
+.galeria-foto {
+  min-width: 0;
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px solid #414141;
+  border-radius: 8px;
+  background: var(--preto);
+}
+
+.galeria-foto img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.galeria-foto figcaption {
+  margin-top: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+#mensagem-galeria {
+  white-space: pre-line;
+}
+
+@media (max-width: 600px) {
+  .galeria-miniaturas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Controles individuais das fotografias */
+.galeria-foto label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.foto-legenda {
+  width: 100%;
+  min-width: 0;
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid #777;
+  border-radius: 6px;
+  background: var(--preto);
+  color: white;
+  font: inherit;
+  resize: vertical;
+}
+
+.foto-legenda:focus-visible {
+  outline: 3px solid var(--verde);
+  outline-offset: 3px;
+}
+
+.foto-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}

@@ -332,6 +332,7 @@ async function verificarAcesso() {
   const gestor = acesso.perfil === "gestor";
 
   document.querySelector("#abrir-agenda").hidden = gestor;
+  document.querySelector("#abrir-galeria").hidden = gestor;
 
   document.querySelector("#conta").textContent = acesso.email;
 

@@ -20,6 +20,7 @@
   <!-- Estilos da página pública -->
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/institucional.css">
+  <link rel="stylesheet" href="assets/css/galeria-publica.css">
 
   <!-- Navegação e consulta da agenda -->
   <script src="assets/js/main.js" defer></script>
@@ -388,84 +389,37 @@
     </section>
 
     <!-- Galeria: aguardando os álbuns reais -->
-    <section id="galeria" class="secao fundo-escuro">
-      <div class="container">
-        <p class="etiqueta">GALERIA DA GALERA</p>
+<section id="galeria" class="secao fundo-escuro">
+  <div class="container">
+    <p class="etiqueta">GALERIA DA GALERA</p>
+    <h2>Cada pedal, uma história.</h2>
 
-        <h2>Cada pedal, uma história.</h2>
+    <p>
+      Conheça os caminhos, as aventuras e os encontros
+      do Pedal Paralelo.
+    </p>
 
-        <p>
-          Os encontros passam, mas as lembranças ficam.
-          Aqui vamos reunir as fotos dos passeios e das viagens
-          do Pedal Paralelo, organizadas por álbum.
-        </p>
+    <p id="galeria-publica-status" role="status" aria-live="polite">
+      Carregando álbuns…
+    </p>
 
-        <div class="albuns">
-          <article class="album">
-            <div class="album-capa">
-              <span>FOTOS EM BREVE</span>
-            </div>
+    <div
+      id="galeria-publica-lista"
+      class="albuns"
+      aria-busy="true"
+    ></div>
 
-            <div class="album-conteudo">
-              <p class="album-categoria">PASSEIOS</p>
+    <button id="mais-albuns" class="botao" type="button" hidden>
+      Carregar mais álbuns
+    </button>
 
-              <h3>Nossos pedais</h3>
+    <noscript>
+      Ative o JavaScript para consultar as fotografias.
+    </noscript>
+  </div>
 
-              <p>
-                Os registros dos encontros e dos caminhos
-                percorridos pela galera.
-              </p>
-
-              <span class="album-status">
-                Aguardando o primeiro álbum
-              </span>
-            </div>
-          </article>
-
-          <article class="album">
-            <div class="album-capa album-capa-viagens">
-              <span>FOTOS EM BREVE</span>
-            </div>
-
-            <div class="album-conteudo">
-              <p class="album-categoria">CICLO VIAGENS</p>
-
-              <h3>Aventuras pelo caminho</h3>
-
-              <p>
-                Paisagens, destinos e momentos das viagens
-                que compartilhamos sobre duas rodas.
-              </p>
-
-              <span class="album-status">
-                Aguardando o primeiro álbum
-              </span>
-            </div>
-          </article>
-
-          <article class="album">
-            <div class="album-capa album-capa-galera">
-              <span>FOTOS EM BREVE</span>
-            </div>
-
-            <div class="album-conteudo">
-              <p class="album-categoria">A GALERA</p>
-
-              <h3>Quem pedala junto</h3>
-
-              <p>
-                A amizade, as paradas e os encontros que
-                também fazem parte de cada aventura.
-              </p>
-
-              <span class="album-status">
-                Aguardando o primeiro álbum
-              </span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+  <script type="module" src="assets/js/galeria-publica.js"></script>
+</section>
 
     <!-- Apresentação pública da administração -->
     <section id="administradores" class="secao container">
@@ -536,7 +490,17 @@
                 Oficina parceira do Pedal Paralelo.
                 Conheça seus serviços pelo Instagram.
               </p>
-
+                <p>
+                <strong>WhatsApp:</strong>
+                <a
+                    href="https://wa.me/5521976882376"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Conversar com a Fórmula & Bike pelo WhatsApp"
+                >
+                    (21) 97688-2376
+                </a>
+                </p>
               <a
                 href="https://www.instagram.com/form_bike/"
                 target="_blank"
