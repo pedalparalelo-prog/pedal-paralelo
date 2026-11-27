@@ -39,3 +39,20 @@ document.addEventListener("keydown", (evento) => {
 
 telaMenor.addEventListener("change", ajustarNavegacao);
 ajustarNavegacao();
+
+// Mantém as âncoras visíveis abaixo do cabeçalho.
+const cabecalho = document.querySelector(".cabecalho");
+
+if (cabecalho) {
+  const atualizarAlturaCabecalho = () => {
+    document.documentElement.style.setProperty(
+      "--altura-cabecalho",
+      `${Math.ceil(cabecalho.getBoundingClientRect().height) + 16}px`
+    );
+  };
+
+  const observadorCabecalho = new ResizeObserver(atualizarAlturaCabecalho);
+  observadorCabecalho.observe(cabecalho);
+
+  atualizarAlturaCabecalho();
+}
