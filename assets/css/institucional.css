@@ -1,0 +1,127 @@
+/* Fotografia real do grupo */
+.grupo-fotografia {
+  margin: 0 0 3rem;
+  overflow: hidden;
+  border: 1px solid #414141;
+  border-radius: 12px;
+  background: var(--preto);
+}
+
+.grupo-fotografia img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.grupo-fotografia figcaption {
+  padding: 1rem 1.25rem;
+  color: var(--verde);
+  font-weight: bold;
+  text-align: center;
+}
+
+/* História e missão */
+.grupo-missao {
+  max-width: 850px;
+}
+
+.grupo-missao p {
+  max-width: none;
+}
+
+.grupo-manifesto {
+  margin-block: 2rem;
+  padding: 1.5rem;
+  border-left: 4px solid var(--laranja);
+  background: var(--suave);
+  color: var(--verde);
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Parceiros e apoio */
+.parceiros-grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.parceiro-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #414141;
+  border-radius: 10px;
+  background: var(--papel);
+}
+
+.parceiro-logo {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  padding: 1.5rem;
+  border-bottom: 3px solid var(--verde);
+  background: #fff;
+}
+
+.parceiro-logo-escuro {
+  background: #0b0b0b;
+  border-color: var(--laranja);
+}
+
+.parceiro-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.parceiro-conteudo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.5rem;
+}
+
+.parceiro-conteudo .etiqueta {
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+}
+
+.parceiro-conteudo h3 {
+  margin-block: 0 1rem;
+  font-size: 1.5rem;
+}
+
+.parceiro-conteudo a {
+  color: var(--verde);
+  font-weight: bold;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+.parceiro-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media (max-width: 900px) {
+  .parceiros-grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .parceiros-grade {
+    grid-template-columns: 1fr;
+  }
+
+  .grupo-manifesto {
+    padding: 1.25rem;
+  }
+}

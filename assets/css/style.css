@@ -921,3 +921,57 @@ h3 {
 html {
   scroll-padding-top: var(--altura-cabecalho, 160px);
 }
+
+/* Orientações para novos participantes */
+.participar-passos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-block: 2rem;
+  padding-left: 1.5rem;
+}
+
+.participar-passos li {
+  padding: 1.5rem;
+  border-bottom: 3px solid var(--verde);
+  background: var(--papel);
+  border-radius: 8px;
+}
+
+.participar-passos li::marker {
+  color: var(--verde);
+  font-weight: bold;
+}
+
+.participar-passos h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+.participar-passos p {
+  margin-bottom: 0;
+}
+
+.participar-convite {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-left: 4px solid var(--laranja);
+  background: var(--preto);
+}
+
+.participar-convite h3 {
+  margin-top: 0;
+}
+
+.participar-lema {
+  color: var(--verde);
+  font-size: 1.35rem;
+  font-style: italic;
+  font-weight: 900;
+}
+
+@media (max-width: 700px) {
+  .participar-passos {
+    grid-template-columns: 1fr;
+  }
+}

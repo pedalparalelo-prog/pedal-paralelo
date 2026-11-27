@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Editar Agenda | Pedal Paralelo</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+  <link rel="stylesheet" href="assets/css/agenda-editor.css">
+  <script type="module" src="assets/js/agenda-editor.js"></script>
+  <script type="module" src="assets/js/agenda-preview.js"></script>
+</head>
+<body class="pagina-admin">
+  <main class="acesso-card">
+    <p class="etiqueta">PAINEL EDITORIAL</p>
+    <h1>Agenda de pedais</h1>
+
+    <p id="status-agenda" role="status" aria-live="polite">
+      Verificando acesso…
+    </p>
+
+    <section id="area-agenda" hidden>
+      <h2>Novo pedal</h2>
+      <p>
+        Preencha as informações disponíveis.
+        Salvar como rascunho não publica o evento.
+      </p>
+
+      <form id="form-agenda">
+        <label for="titulo">Nome do pedal *</label>
+        <input
+          id="titulo"
+          name="titulo"
+          type="text"
+          minlength="3"
+          maxlength="120"
+          required
+        >
+
+        <label for="descricao">Descrição e orientações</label>
+        <textarea
+          id="descricao"
+          name="descricao"
+          rows="5"
+          maxlength="10000"
+        ></textarea>
+
+        <label for="saida-em">Data e horário de saída</label>
+        <input
+          id="saida-em"
+          name="saida_em"
+          type="datetime-local"
+          aria-describedby="aviso-horario"
+        >
+        <p id="aviso-horario" class="acesso-nota">
+          Use o horário local do seu computador.
+          Confira se o fuso horário está configurado corretamente.
+        </p>
+
+        <label for="local-saida">Local de saída</label>
+        <input
+          id="local-saida"
+          name="local_saida"
+          type="text"
+          maxlength="300"
+        >
+
+        <label for="destino">Destino</label>
+        <input
+          id="destino"
+          name="destino"
+          type="text"
+          maxlength="300"
+        >
+
+        <div class="agenda-campos">
+          <div>
+            <label for="distancia">Distância em quilômetros</label>
+            <input
+              id="distancia"
+              name="distancia_km"
+              type="number"
+              min="0"
+              max="99999.99"
+              step="0.01"
+            >
+          </div>
+
+          <div>
+            <label for="altimetria">Altimetria acumulada em metros</label>
+            <input
+              id="altimetria"
+              name="altimetria_m"
+              type="number"
+              min="0"
+              max="2147483647"
+              step="1"
+            >
+          </div>
+        </div>
+
+        <label for="dificuldade">Dificuldade</label>
+        <select id="dificuldade" name="dificuldade">
+          <option value="">A definir</option>
+          <option value="leve">Leve</option>
+          <option value="moderada">Moderada</option>
+          <option value="dificil">Difícil</option>
+        </select>
+
+        <button id="salvar-agenda" class="botao" type="submit">
+          Salvar rascunho
+        </button>
+      </form>
+
+      <p id="mensagem-agenda" role="status" aria-live="polite"></p>
+
+      <div class="editores-cabecalho">
+        <h2>Eventos cadastrados</h2>
+        <button id="recarregar-agenda" class="botao-secundario" type="button">
+          Atualizar lista
+        </button>
+      </div>
+
+      <ul id="lista-agenda" class="lista-editores"></ul>
+    </section>
+
+    <p><a href="admin.html">Voltar ao painel de acesso</a></p>
+
+    <noscript>Ative o JavaScript para utilizar o painel.</noscript>
+  </main>
+</body>
+</html>

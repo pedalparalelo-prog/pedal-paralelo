@@ -1,0 +1,160 @@
+/* Layout da área restrita */
+.pagina-admin {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+}
+
+.acesso-card {
+  width: min(100%, 760px);
+  min-width: 0;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid #383838;
+  border-top: 4px solid var(--verde);
+  border-radius: 12px;
+  background: var(--suave);
+}
+
+.acesso-logo {
+  display: block;
+  width: 130px;
+  height: auto;
+  margin: 0 auto 2rem;
+}
+
+.acesso-card h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.acesso-card h2 {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+}
+
+.acesso-card p {
+  overflow-wrap: anywhere;
+}
+
+.acesso-card button {
+  cursor: pointer;
+}
+
+.acesso-card button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+#status {
+  padding-block: 1rem;
+}
+
+#acesso-autorizado,
+#gestao-editores {
+  margin-block: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #414141;
+}
+
+/* Cadastro de editores */
+#form-editor {
+  display: grid;
+  gap: 0.75rem;
+  margin-block: 1.5rem;
+}
+
+#form-editor label {
+  font-weight: bold;
+}
+
+#email-editor {
+  width: 100%;
+  min-width: 0;
+  padding: 0.85rem;
+  border: 1px solid #777;
+  border-radius: 6px;
+  background: var(--preto);
+  color: white;
+  font: inherit;
+}
+
+#email-editor:focus-visible {
+  outline: 3px solid var(--verde);
+  outline-offset: 3px;
+}
+
+#form-editor .botao {
+  justify-self: start;
+}
+
+#mensagem-editores {
+  min-height: 1.7em;
+}
+
+/* Lista de editores */
+.editores-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.editores-cabecalho h3 {
+  margin: 0;
+}
+
+.lista-editores {
+  display: grid;
+  gap: 1rem;
+  margin-block: 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.editor-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #505050;
+  border-radius: 8px;
+  background: var(--preto);
+}
+
+.editor-dados {
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.editor-email {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.editor-estado {
+  display: block;
+  margin-top: 0.25rem;
+  color: #d0d0d0;
+}
+
+.botao-secundario {
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--verde);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--verde);
+  font: inherit;
+  font-weight: bold;
+}
+
+.botao-secundario:hover {
+  background: #28321b;
+}
+
+.acesso-nota {
+  color: #c9c9c9;
+  font-size: 0.9rem;
+}
